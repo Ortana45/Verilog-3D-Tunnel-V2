@@ -1,10 +1,10 @@
 
 # Tiny Tapeout project information
 project:
-  title:        ""      # Project title
-  author:       ""      # Your name
-  discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  ""      # One line description of what your project does
+  title:        "3D Perspective VGA Tunnel & Synth"      # Project title
+  author:       "Zhi Heng"      # Your name
+  discord:      "ortana."      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
+  description:  "Real-time 60 FPS 4-walled 3D perspective tunnel on 640x480 VGA with 4x4 Bayer dithering, figure-8 camera sway, and frame-synced chiptune/Bytebeat audio in a 1x1 tile."      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     25175000       # Clock frequency in Hz (or 0 if not applicable)
 
